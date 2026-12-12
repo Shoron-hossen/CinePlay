@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
@@ -6,12 +6,12 @@
 
     <application>
         <activity
-            android:name="io.github.aedev.flow.discord.DiscordLoginActivity"
+            android:name="io.github.cineplay.app.discord.DiscordLoginActivity"
             android:exported="false"
             android:theme="@style/Theme.Flow" />
 
         <receiver
-            android:name="io.github.aedev.flow.updater.UpdateInstallReceiver"
+            android:name="io.github.cineplay.app.updater.UpdateInstallReceiver"
             android:exported="false" />
 
         <service

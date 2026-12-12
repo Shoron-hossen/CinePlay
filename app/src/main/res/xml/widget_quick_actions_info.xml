@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
     android:minWidth="250dp"
     android:minHeight="40dp"
@@ -12,6 +12,6 @@
     android:initialLayout="@layout/glance_default_loading_layout"
     android:description="@string/widget_quick_actions_description"
     android:resizeMode="horizontal"
-    android:configure="io.github.aedev.flow.widget.config.WidgetConfigActivity"
+    android:configure="io.github.cineplay.app.widget.config.WidgetConfigActivity"
     android:widgetFeatures="reconfigurable|configuration_optional"
     android:widgetCategory="home_screen" />

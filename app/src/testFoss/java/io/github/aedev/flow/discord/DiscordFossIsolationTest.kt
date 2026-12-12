@@ -1,4 +1,4 @@
-package io.github.aedev.flow.discord
+﻿package io.github.cineplay.app.discord
 
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
